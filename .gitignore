@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private Local Config
+players.yaml
+credentials.json
+token.json
+
+# Session Recordings
+*.zip
+*.flac
+*.ogg
+*.wav
